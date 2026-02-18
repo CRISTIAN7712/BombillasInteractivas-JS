@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bombillas Interactivas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>💡 Bombillas Interactivas</h1>
+    <p id="mensaje">Haz clic en una bombilla para encenderla o apágala.</p>
+
+    <div id="tablero"></div>
+
+    <div class="botones">
+        <button id="fiesta">Modo Fiesta 🎉</button>
+        <button id="detener">Detener</button>
+        <button id="apagar">Apagar todo</button>
+    </div>
+
+    <div class="led-input">
+        <div id="contenedor-mensajes">
+            <div class="grupo-input">
+                <input type="text" class="frase-led" placeholder="Escribe tu mensaje">
+            </div>
+        </div>
+        
+        <div class="controles-mensajes">
+            <button id="btnAgregarInput">➕ Agregar Frase</button>
+            <button id="mostrarTexto">Mostrar Todo en LED</button>
+        </div>
+    </div>
+
+    <div class="color-selector">
+        <label for="colorPicker">Color del texto:</label>
+        <input type="color" id="colorPicker" value="#ff0000">
+    </div>
+
+    <!-- 🔥 CONTROL DE VELOCIDAD -->
+    <div class="velocidad-control">
+        <label for="velocidad">Velocidad:</label>
+        <input type="range" id="velocidad" min="30" max="400" value="150">
+        <span id="valorVelocidad">150</span> ms
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

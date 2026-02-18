@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #111;
+    color: white;
+}
+
+
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(40, 20px); /* Más columnas para texto */
+    gap: 5px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+.bombilla {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #333, #000);
+    box-shadow: 0 0 5px #000;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+
+.encendida {
+    transform: scale(1.1);
+}
+
+
+.botones, .led-input {
+    margin-top: 20px;
+}
+
+
+button, input {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+}
+
+
+button {
+    background: #ff4081;
+    color: white;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background: #e91e63;
+}
+
+
+input {
+    width: 200px;
+}
+
+.grupo-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    justify-content: center;
+}
+
+.frase-led {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.btn-borrar {
+    background: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+.controles-mensajes {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
